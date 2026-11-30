@@ -2,19 +2,22 @@
 
 **Data Scientist** in Bogotá, Colombia · M.Sc. Data Science (Universidad ICESI) · B.Sc. Bioengineering
 
-I build machine learning models and data pipelines that turn operational and research data into decisions: predictive maintenance, forecasting, classification on imbalanced data and LLM agents.
+I build machine learning models and data pipelines that turn operational and research data into decisions: predictive maintenance, production forecasting, marketing analytics, computer vision data quality and LLM agents.
 
 ### Featured projects
 
 | Project | What it shows |
 |---|---|
 | [Predictive maintenance (AI4I 2020)](https://github.com/CarlitosLopez24/predictive-maintenance-ai4i) | Failure prediction on imbalanced data (3.4% positives): PR-AUC 0.90, cost-based alarm threshold, failure-mode diagnosis at 98.4% accuracy |
+| [Production forecasting, Vaca Muerta](https://github.com/CarlitosLopez24/production-forecasting-dca) | Decline curve analysis on 641 shale wells: backtested forecasts (23% vs 36% error for a naive baseline), P10/P50/P90 type curves, NPV and an interactive what-if dashboard |
+| [Ad campaign performance](https://github.com/CarlitosLopez24/ad-campaign-performance-analysis) | SQL KPI pipeline that repaired a broken export (33% of rows), audience segmentation and a budget reallocation worth +11.6% conversions at the same spend |
+| [Kvasir-SEG data audit](https://github.com/CarlitosLopez24/kvasir-seg-data-audit) | Computer vision data quality: inclusion criteria for a polyp detection model, 888 of 1,000 images kept, near-duplicate leakage check |
 | [AI meeting scheduler agent](https://github.com/CarlitosLopez24/ai-meeting-scheduler-agent) | LLM tool-calling agent with FastAPI, Google Calendar and Gmail APIs, plus an n8n workflow |
 
 ### Toolbox
 
 **ML & analysis:** Python, pandas, NumPy, scikit-learn, PyTorch, statsmodels, time series forecasting
-**Data:** SQL (PostgreSQL, Oracle), MongoDB, Azure Data Factory, Power BI, Excel
+**Data:** SQL (PostgreSQL, Oracle, DuckDB), MongoDB, Azure Data Factory, Power BI, Excel
 **Engineering:** FastAPI, Git, MLOps (DataTalks.Club MLOps Zoomcamp)
 
 ### Contact
